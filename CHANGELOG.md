@@ -2,6 +2,10 @@
 
 ## Version 0.9.2
 
+### Changes
+
+* Clergy can now work as prostitutes if their rite has the *Accepted* prostitution doctrine or the *Carnal Exaltation* tenet.
+
 ### Fixes
 
 * The *Stress Coping: Consequences* event no longer shows a legitimacy loss for rulers who don't use legitimacy.

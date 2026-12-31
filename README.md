@@ -181,7 +181,8 @@ In order to start working as a prostitute, a character must fulfill certain cond
 * Prostitution must be allowed for their gender by the Carnalitas *Prostitution System* game rule.
 * Must be able to have sex (adult, not imprisoned, no serious wounds or diseases, and not incapable or celibate).
 * Must be younger than 45 years.
-* Must not be clergy or a monk.
+* Must not be a monk or nun.
+* Must not be clergy, unless their rite has the *Accepted* prostitution doctrine or the *Carnal Exaltation* tenet.
 * If married or a concubine, prostitution must be accepted by the faith of their primary spouse or concubinist.
 * If a courtier or a hostage, prostitution must be accepted by the faith of their liege or warden.
 

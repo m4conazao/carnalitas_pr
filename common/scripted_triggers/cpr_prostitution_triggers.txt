@@ -9,10 +9,18 @@
 		effective_age < carn_prostitution_age_cutoff
 	}
 
-	# Not clergy or devoted
-	NOR = {
-		is_clergy = yes
-		has_trait = devoted
+	# Not devoted, and not clergy unless their rite allows it
+	NOT = { has_trait = devoted }
+	trigger_if = {
+		limit = {
+			rite = {
+				NOR = {
+					rite_has_doctrine = carn_doctrine_prostitution_accepted
+					rite_has_parameter = tenet_carnal_exaltation_clergy_no_continence
+				}
+			}
+		}
+		is_clergy = no
 	}
 
 	# Primary spouse accepts prostitution if married,
@@ -170,13 +178,18 @@ cpr_in_diplo_range_trigger = {
 	NOT = { this = $PARTY$ }
 	trigger_if = {
 		limit = {
-			$PARTY$ = { is_landless_adventurer = yes }
+			$PARTY$ = {
+				OR = {
+					is_landless_adventurer = yes
+					has_government = merchant_government
+				}
+			}
 		}
 		save_temporary_scope_as = character1
-		#Has to be used instead of diplo range checks in laamp to landed interactions
-		ep3_laamp_diplo_range_trigger = {
+		#Has to be used instead of diplo range checks in laamp or merchant to landed interactions
+		exceptional_diplo_range_trigger = {
+			CHARACTER = $PARTY$
 			TARGET = scope:character1
-			LAAMP = $PARTY$
 		}
 	}
 	trigger_else = {

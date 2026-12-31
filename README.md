@@ -4,7 +4,7 @@
 
 A comprehensive rework of the Carnalitas prostitution system aiming at improved balance and better integration with other aspects of the game. Now also complemented by a "Carnalitas Historical Prostitution Doctrines" mod that enables such doctrines for all faiths.
 
-The latest version is compatible with CK3 1.19.x and Carnalitas 2.16. If you are still on CK3 1.18.x, download [version 0.6.2](https://github.com/pharaox/carnalitas_pr/releases/download/0.6.2/carnalitas_prostitution_reimagined-0.6.2.zip) instead, and use it with Carnalitas 2.15.
+The latest version is compatible with CK3 1.21.x and Carnalitas 2.19. If you are still on CK3 1.20.x, download [version 0.8.0](https://github.com/pharaox/carnalitas_pr/releases/download/0.8.0/carnalitas_prostitution_reimagined-0.8.0.zip) instead, and use it with Carnalitas 2.18.
 
 ## Overview
 
@@ -29,7 +29,7 @@ With this mod:
 * *Make Love* **prostitution prices** scale more gradually with the *Prostitute* trait XP, and so does **stress loss**.
 * Having sex with a prostitute may result in **secrets being learned** by either of the partners.
 
-This mods also adds new prostitution-related interactions and events:
+This mod also adds new prostitution-related interactions and events:
 
 * Players can use the **Interact with Prostitute** interaction to easily find working prostitutes and interact with them.
 * Landless adventurer characters can get the **A Night's Diversion** task contract to entertain a ruler.
@@ -71,6 +71,7 @@ If you like this mod, you may also consider my other mods:
 * [Search & Trade Artifacts](https://steamcommunity.com/sharedfiles/filedetails/?id=2962238514), search for artifacts, buy them from other characters, and sell them to other characters.
 * [Travelers](https://steamcommunity.com/sharedfiles/filedetails/?id=3082182371), characters always travel to their home when it changes instead of teleporting.
 * [Active Courtiers](https://steamcommunity.com/sharedfiles/filedetails/?id=3157170996), courtiers search for spouses themselves for less micromanagement, stronger AI, and immersion.
+* [Pyrates](https://steamcommunity.com/sharedfiles/filedetails/?id=3797518189), take landless adventure to the seas with new buildings, contracts, and events.
 
 Thumbnail Source: [*An Algerian Prostitute* by Frederick Arthur Bridgman](https://www.meisterdrucke.uk/fine-art-prints/Frederick-Arthur-Bridgman/842422/An-Algerian-Prostitute.html)
 
@@ -159,7 +160,7 @@ Since *Working as a Prostitute* is a modifier rather than a trait, finding worki
 
 ### Entertaining Rulers as a Landless Adventurer
 
-With this mod, landless adventurer player characters can get the new *A Night's Diversion* task contract. It requires you to travel to a ruler's residence and provide entertainment. You can then choose from several options based on the employer's interests — music, poetry, dance, fortune-telling, illusions, or companionship (sex). The success may depend on your *Diplomacy*, *Intrigue*, *Learning*, or *Prowess* skills. You may also assign a suitable follower to perform in your place.
+With this mod, landless adventurer player characters can get the new *A Night's Diversion* task contract. It requires you to travel to a ruler's residence and provide entertainment. You can then choose from several options based on the employer's interests: music, poetry, dance, fortune-telling, illusions, or companionship (sex). The success may depend on your *Diplomacy*, *Intrigue*, *Learning*, or *Prowess* skills. You may also assign a suitable follower to perform in your place.
 
 While this contract is not limited to prostitutes, characters with the *Prostitute* trait get a bonus to the probability of getting it. Since this is a *Diplomacy* contract, it is also more likely with *Explorers* camp purpose.
 
@@ -180,7 +181,8 @@ In order to start working as a prostitute, a character must fulfill certain cond
 * Prostitution must be allowed for their gender by the Carnalitas *Prostitution System* game rule.
 * Must be able to have sex (adult, not imprisoned, no serious wounds or diseases, and not incapable or celibate).
 * Must be younger than 45 years.
-* Must not be clergy or a monk.
+* Must not be a monk or nun.
+* Must not be clergy, unless their rite has the *Accepted* prostitution doctrine or the *Carnal Exaltation* tenet.
 * If married or a concubine, prostitution must be accepted by the faith of their primary spouse or concubinist.
 * If a courtier or a hostage, prostitution must be accepted by the faith of their liege or warden.
 
@@ -224,7 +226,7 @@ The chances for contracting STD in various situations after changes by this mod 
 
 The price for having sex with a prostitute via the Carnalitas *Make Love* interaction scales more gradually with the *Prostitute* trait XP, and the stress loss scales similarly. Having sex with a "masterful" prostitute (100 XP) is twice as expensive, and loses twice the amount of stress, compared with having sex with a "novice" prostitute (0 XP).
 
-Having sex with prostitutes in stress-coping and other events costs a fixed amount of gold and confers fixed benefits. The actual amount depends on the monthly income, with 15 as minimum.
+Having sex with prostitutes in stress-coping and other events costs a fixed amount of gold and confers fixed benefits. The actual amount depends on the monthly income, with 15 as the minimum.
 
 #### Learning Secrets
 

@@ -1,5 +1,41 @@
 # Changelog
 
+## Version 0.9.2
+
+### Changes
+
+* Clergy can now work as prostitutes if their rite has the *Accepted* prostitution doctrine or the *Carnal Exaltation* tenet.
+
+### Fixes
+
+* The *Stress Coping: Consequences* event no longer shows a legitimacy loss for rulers who don't use legitimacy.
+
+## Version 0.9.1
+
+### Compatibility
+
+* Adapted to CK3 1.21.1.
+
+### Fixes
+
+* Visiting a brothel to relieve stress now counts towards the fulfillment of the lustful or rakish trait, as in vanilla.
+
+## Version 0.9.0
+
+### Compatibility
+
+* Adapted to CK3 1.21.0 and Carnalitas 2.19.
+
+### Changes
+
+* The *A Night's Diversion* contract is now offered less often, and no longer by shy, paranoid, or cynical employers.
+
+## Version 0.8.0
+
+### Compatibility
+
+* Adapted to CK3 1.20.0.3 and Carnalitas 2.17.
+
 ## Version 0.7.0
 
 ### Compatibility
